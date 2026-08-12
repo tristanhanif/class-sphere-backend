@@ -1,0 +1,20 @@
+# dependencies
+/node_modules
+
+# build
+/dist
+
+# environment & secrets (API keys, JWT secret, service account)
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+
+# coverage
+/coverage
+
+backend/serviceAccount.json
+serviceAccount.json

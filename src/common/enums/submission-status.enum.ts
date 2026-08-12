@@ -1,0 +1,5 @@
+export enum SubmissionStatus {
+  BELUM_DINILAI = 'BELUM_DINILAI',
+  SUDAH_DINILAI = 'SUDAH_DINILAI',
+  PERLU_REVISI = 'PERLU_REVISI',
+}
